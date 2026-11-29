@@ -35,13 +35,16 @@ Daniel R. Jiang Webpage Design/Template
     <link rel="apple-touch-icon" href="img/favicon.svg">
     <link rel="shortcut icon" href="img/favicon.svg">
 
+    <!-- Goeist Serif for body text (self-hosted) -->
+    <link rel="preload" href="fonts/GoeistSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+
     <!-- Google Fonts with preconnect for faster loading -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style"
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&family=Ma+Shan+Zheng&display=swap">
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&family=Ma+Shan+Zheng&display=swap">
     <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&family=Ma+Shan+Zheng&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&family=Ma+Shan+Zheng&display=swap"
         rel="stylesheet">
 
     <!-- Font Awesome (replace with your preferred icon set if desired) -->
@@ -153,19 +156,18 @@ ${items}
 }
 
 function renderBio(meta, about) {
-  const social = meta.social.map((s) =>
-    `                            <a ${EXT} href="${s.url}" aria-label="${s.label}"><i class="${s.icon}"></i></a>`
-  ).join('\n');
+  // CV first, then each social profile, as underlined text links with an arrow.
+  const linkItems = [
+    ...(meta.cv ? [{ label: 'CV', url: meta.cv }] : []),
+    ...meta.social,
+  ].map((l) => `<a ${EXT} href="${l.url}">${l.label}</a><span class="bio-link-arrow" aria-hidden="true">↗</span>`)
+    .join('<span class="bio-link-sep" aria-hidden="true">·</span>');
+  // The address is never written out whole: js/main.js builds the mailto link on click.
+  const [emailUser, emailDomain] = meta.email.split('@');
   const summary = about.summaryParagraphs.map((p) => `                            <p>
                                 ${p}
                             </p>`).join('\n');
   const details = about.subsections.map(renderDetailSection).join('\n\n');
-  const cvBlock = meta.cv ? `
-
-                            <div class="bio-sidebar-block">
-                                <span class="bio-sidebar-label">CV</span>
-                                <a class="bio-sidebar-emphasis" href="${meta.cv}" download="${meta.name.replace(/\s+/g, '_')}_CV.pdf">Download PDF</a>
-                            </div>` : '';
   return `        <!-- Biography Card -->
         <div class="bio-card" id="about-section">
             <div class="container-fluid">
@@ -179,13 +181,14 @@ function renderBio(meta, about) {
                         <div class="bio-sidebar-stack">
                             <div class="bio-sidebar-block">
                                 <span class="bio-sidebar-label">Email</span>
-                                <a class="bio-sidebar-emphasis" href="mailto:${meta.email}">${meta.email}</a>
-                            </div>${cvBlock}
-                        </div>
+                                <a class="bio-sidebar-emphasis bio-email" href="#" data-email-user="${emailUser}" data-email-domain="${emailDomain}">${emailUser} [at] ${emailDomain}</a>
+                            </div>
 
-                        <nav class="bio-social-links" aria-label="Social media profiles">
-${social}
-                        </nav>
+                            <div class="bio-sidebar-block">
+                                <span class="bio-sidebar-label">Links</span>
+                                <span class="bio-sidebar-emphasis bio-sidebar-links">${linkItems}</span>
+                            </div>
+                        </div>
                     </aside>
 
                     <div class="bio-main">

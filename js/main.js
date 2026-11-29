@@ -12,6 +12,7 @@
  * 5. Tag Filtering - Filters publications by category tags
  * 6. Menu Link Scroll - Aligns in-page navigation to section starts
  * 7. Menu Active State - Highlights the current section in the fixed header
+ * 8. Email Link - Builds the mailto link on click so the address isn't in the page source
  */
 
 (function() {
@@ -33,7 +34,8 @@
             tagFilter: '.tag-filter',
             publicationRow: '#publications-section .publication-row',
             siteMenu: '.site-menu',
-            siteMenuLink: '.site-menu-link[href^="#"]'
+            siteMenuLink: '.site-menu-link[href^="#"]',
+            emailLink: '[data-email-user][data-email-domain]'
         },
 
         // Theme Toggle
@@ -717,6 +719,21 @@
     }
 
     // ==========================================================================
+    // 8. Email Link
+    // The page shows "user [at] domain" and keeps the parts in data attributes,
+    // so scrapers reading the HTML never see a whole address.
+    // ==========================================================================
+
+    function initEmailLinks() {
+        document.querySelectorAll(CONFIG.selectors.emailLink).forEach(function(link) {
+            link.addEventListener('click', function(event) {
+                event.preventDefault();
+                window.location.href = 'mailto:' + link.dataset.emailUser + '@' + link.dataset.emailDomain;
+            });
+        });
+    }
+
+    // ==========================================================================
     // Initialize all modules
     // ==========================================================================
 
@@ -727,5 +744,6 @@
     initTagFiltering();
     initMenuLinkScroll();
     initMenuActiveState();
+    initEmailLinks();
 
 })();
