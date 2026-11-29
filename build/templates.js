@@ -104,7 +104,7 @@ function chromeBottom() {
   return `    </main>
 
     <p class="template-credit">
-        Designed by <a ${EXT} href="https://danielrjiang.github.io/">Daniel R. Jiang</a>.
+        Inspired by <a ${EXT} href="https://danielrjiang.github.io/">Daniel R. Jiang</a>.
     </p>
     <button class="back-to-top" aria-label="Back to top">
         <i class="fas fa-arrow-up"></i>
@@ -322,9 +322,9 @@ function renderExperience(section) {
     const org = e.data.organization_url
       ? `<a ${EXT} href="${e.data.organization_url}">${e.data.organization}</a>`
       : e.data.organization;
-    return `                <div class="course-row">
+    return `                <div class="course-row project-row">
                     <div class="row-icon">
-                        <h5>${e.data.label}</h5>
+                        <p class="blog-date project-date">${e.data.date}</p>
                     </div>
                     <div class="row-content">
                         <p class="publication-title">${e.title}, <span class="journal-submitted">${org}</span></p>
@@ -339,16 +339,10 @@ function renderExperience(section) {
 // url and links are optional: projects without a public page render unlinked.
 function renderProjects(section) {
   const rows = section.entries.map((e) => {
-    const icon = `<img src="${e.data.icon}" class="publication-icon" loading="lazy" alt="${e.data.icon_alt}" />`;
-    const iconHtml = e.data.url
-      ? `<a ${EXT} href="${e.data.url}">
-                            ${icon}
-                        </a>`
-      : icon;
     const title = e.data.url ? `<a ${EXT} href="${e.data.url}">${e.title}</a>` : e.title;
-    return `                <div class="publication-row">
+    return `                <div class="publication-row project-row">
                     <div class="row-icon">
-                        ${iconHtml}
+                        <p class="blog-date project-date">${e.data.date}</p>
                     </div>
                     <div class="row-content">
                         <p class="publication-title">${title}</p>
@@ -360,7 +354,10 @@ function renderProjects(section) {
 }
 
 function renderMusic(section) {
-  const rows = section.entries.map((e) => `                <div class="music-row">
+  const rows = section.entries.map((e) => `                <div class="course-row project-row">
+                    <div class="row-icon">
+                        <p class="blog-date project-date">${e.data.date}</p>
+                    </div>
                     <div class="row-content">
                         <p class="publication-title"><a ${EXT} href="${e.data.url}">${e.title}</a></p>
                         <p class="teaching-position">${e.data.subtitle}</p>
@@ -379,8 +376,8 @@ function renderBlog(section) {
                         <div class="blog-content">
                             <div class="blog-title-row">
                                 <p class="blog-title"><a ${EXT} href="${e.data.url}">${e.title}</a></p>
-                                <span class="blog-tag">${e.data.tag}</span>
-                            </div>
+${e.data.tag ? `                                <span class="blog-tag">${e.data.tag}</span>
+` : ''}                            </div>
                             <p class="blog-excerpt">${e.description}</p>
                             <p class="blog-links">
                                 <a ${EXT} href="${e.data.url}">${e.data.link_label}</a>

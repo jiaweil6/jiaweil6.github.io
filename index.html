@@ -80,8 +80,8 @@ Daniel R. Jiang Webpage Design/Template
                 <a class="site-menu-link" href="#about-section">About</a>
                 <a class="site-menu-link" href="#education-section">Education</a>
                 <a class="site-menu-link" href="#experience-section">Experience</a>
-                <a class="site-menu-link" href="#teaching-section">Teaching</a>
                 <a class="site-menu-link" href="#projects-section">Projects</a>
+                <a class="site-menu-link" href="#music-section">Music</a>
                 <a class="site-menu-link" href="#blog-section">Blog</a>
             </div>
         </div>
@@ -127,7 +127,7 @@ Daniel R. Jiang Webpage Design/Template
                                 Hey, I'm David! I'm an undergrad at Carnegie Mellon University in the BESA program, studying Electrical and Computer Engineering and Music Technology. As a musician, engineer, and researcher, I'm particularly interested in how advanced technology can help people become a more creative version of themselves. My engineering interests center on signal processing, especially signals sampled at 44.1 kHz. Feel free to reach out if you have any questions, or if you just want to chat!
                             </p>
                             <p>
-                                Right now I'm a research intern in Prof. Chris Donahue's <a target="_blank" rel="noopener noreferrer" href="https://gclef-cmu.org">G-CLef lab</a>, a teaching assistant for Intro to Computer Music, and I'm building a pedal-morphing guitar instrument for my BXA capstone.
+                                Right now I'm a teaching assistant for Intro to Computer Music with Prof. Chris Donahue, and I'm working on machine learning for music: steering a music diffusion model to write DJ transitions, and fine-tuning Piano Genie to play jazz and J-pop.
                             </p>
                             <p>
                                 I'm also a sports enthusiast. Collegiate-level badminton player 🏸, single-digit handicap golfer ⛳, and recently a V2-4 climber 🧗. I'm always down to stay active, so definitely hit me up if you're interested!
@@ -140,7 +140,7 @@ Daniel R. Jiang Webpage Design/Template
                                 <ul class="bio-detail-list">
                                     <li>Audio Signal Processing</li>
                                     <li>Generative Music</li>
-                                    <li>Neural Audio Effects</li>
+                                    <li>Machine Learning</li>
                                     <li>Electroacoustics</li>
                                 </ul>
                             </section>
@@ -149,8 +149,16 @@ Daniel R. Jiang Webpage Design/Template
                                 <h2 class="bio-detail-heading" id="bio-skills-heading">Skills</h2>
                                 <div class="bio-detail-stack">
                                     <div class="bio-detail-item">
+                                        <p class="bio-detail-title">Machine Learning</p>
+                                        <p class="bio-detail-subtitle">PyTorch · Diffusion Models · LoRA · Distillation</p>
+                                    </div>
+                                    <div class="bio-detail-item">
                                         <p class="bio-detail-title">Digital Signal Processing</p>
                                         <p class="bio-detail-subtitle">Python · MATLAB · C · Max/MSP</p>
+                                    </div>
+                                    <div class="bio-detail-item">
+                                        <p class="bio-detail-title">Software</p>
+                                        <p class="bio-detail-subtitle">JavaScript · Git · GitHub Actions</p>
                                     </div>
                                     <div class="bio-detail-item">
                                         <p class="bio-detail-title">Music Production</p>
@@ -220,25 +228,14 @@ Daniel R. Jiang Webpage Design/Template
                     <h3 class="section-header">Experience</h3>
                 </div>
 
-                <div class="course-row">
+                <div class="course-row project-row">
                     <div class="row-icon">
-                        <h5>G-CLef</h5>
-                    </div>
-                    <div class="row-content">
-                        <p class="publication-title">Research Intern, <span class="journal-submitted"><a target="_blank" rel="noopener noreferrer" href="https://gclef-cmu.org">Generative Creativity Lab, Carnegie Mellon University</a></span></p>
-                        <p class="teaching-position">Advised by Prof. Chris Donahue · Sep 2026 – Present</p>
-                        <p class="publication-description">Collaborating with Yewon Kim on an ongoing research project.</p>
-                    </div>
-                </div>
-
-                <div class="course-row">
-                    <div class="row-icon">
-                        <h5>15-322/622</h5>
+                        <p class="blog-date project-date">May 2026 – Aug 2026</p>
                     </div>
                     <div class="row-content">
                         <p class="publication-title">Research Intern, Course Development, <span class="journal-submitted"><a target="_blank" rel="noopener noreferrer" href="https://www.cs.cmu.edu/~15322/">Intro to Computer Music, Carnegie Mellon University</a></span></p>
-                        <p class="teaching-position">Advised by Prof. Chris Donahue · May 2026 – Aug 2026</p>
-                        <p class="publication-description">Co-developed the Fall 2026 redesign of the course, building its interactive online textbook and course website with Jupyter Book and MyST. Added live in-browser Python (Pyodide), interactive Plotly widgets, and Manim animations to teach DSP concepts; built and published <strong>browseraudio</strong>, an open-source library for recording and playing audio in browser-based Python; and wrote new assignments on convolution, Fourier analysis, filters, and reverb with Python autograder tests for Gradescope.</p>
+                        <p class="teaching-position">Advised by Prof. Chris Donahue</p>
+                        <p class="publication-description">Co-developed the course's rebuild from Nyquist to Python, along with its interactive online textbook and course website (Jupyter Book, MyST, GitHub Actions). Built widget libraries for live in-browser Python (Pyodide), Plotly, and Manim that let students hear and see DSP concepts; designed and implemented the convolution, Fourier, and filters assignment end to end, including its Gradescope autograder; and created and published <strong>browseraudio</strong>, an open-source library for recording and playing audio in browser-based Python.</p>
                         <p class="publication-links">
                             <i class="far fa-copy"></i> <a target="_blank" rel="noopener noreferrer" href="https://www.cs.cmu.edu/~15322/">Course site</a>
                             <i class="far fa-arrow-alt-circle-right"></i> <a target="_blank" rel="noopener noreferrer" href="https://github.com/jiaweil6/browseraudio">browseraudio on GitHub</a>
@@ -246,25 +243,15 @@ Daniel R. Jiang Webpage Design/Template
                         </p>
                     </div>
                 </div>
-            </div>
-        </div>
-        <!-- End Experience -->
 
-        <!-- Teaching -->
-        <div class="content-section" id="teaching-section">
-            <div class="container-fluid">
-                <div class="section-header-row">
-                    <h3 class="section-header">Teaching Experience</h3>
-                </div>
-
-                <div class="course-row">
+                <div class="course-row project-row">
                     <div class="row-icon">
-                        <h5><a target="_blank" rel="noopener noreferrer" href="https://www.cs.cmu.edu/~15322/">15-322/622</a></h5>
+                        <p class="blog-date project-date">Jan 2026 – Present</p>
                     </div>
                     <div class="row-content">
-                        <p class="publication-title"><a target="_blank" rel="noopener noreferrer" href="https://www.cs.cmu.edu/~15322/">Intro to Computer Music</a>, <span class="journal-submitted">Undergraduate / Graduate</span></p>
-                        <p class="teaching-position">Teaching Assistant, Spring 2026 – Present</p>
-                        <p class="publication-description">Work with Professor Chris Donahue to support a programming- and project-based course covering digital audio fundamentals, sound synthesis, and audio signal processing. Host office hours, answer student questions on Piazza, lead review sessions, and grade assignments and final projects, with a focus on helping students apply computational tools to sound synthesis, audio effects, and music composition.</p>
+                        <p class="publication-title">Teaching Assistant, <span class="journal-submitted"><a target="_blank" rel="noopener noreferrer" href="https://www.cs.cmu.edu/~15322/">Intro to Computer Music, Carnegie Mellon University</a></span></p>
+                        <p class="teaching-position">Taught by Prof. Chris Donahue</p>
+                        <p class="publication-description">TA for both the original Nyquist course and its Python redesign, a programming- and project-based course covering digital audio, sound synthesis, and audio signal processing. Hold office hours and review sessions, answer student questions on Piazza, and grade assignments and final projects.</p>
                         <p class="publication-links">
                             <i class="far fa-copy"></i> <a target="_blank" rel="noopener noreferrer" href="https://www.cs.cmu.edu/~15322/">Course site</a>
                         </p>
@@ -272,7 +259,7 @@ Daniel R. Jiang Webpage Design/Template
                 </div>
             </div>
         </div>
-        <!-- End Teaching -->
+        <!-- End Experience -->
 
         <!-- Projects -->
         <div class="content-section" id="projects-section">
@@ -281,53 +268,101 @@ Daniel R. Jiang Webpage Design/Template
                     <h3 class="section-header">Projects</h3>
                 </div>
 
-                <div class="publication-row">
+                <div class="publication-row project-row">
                     <div class="row-icon">
-                        <a target="_blank" rel="noopener noreferrer" href="https://jiaweil6.github.io/bxa-capstone/">
-                            <img src="img/publications/project-aurora.svg" class="publication-icon" loading="lazy" alt="Project icon" />
-                        </a>
+                        <p class="blog-date project-date">Nov 2026</p>
                     </div>
                     <div class="row-content">
-                        <p class="publication-title"><a target="_blank" rel="noopener noreferrer" href="https://jiaweil6.github.io/bxa-capstone/">Pedal Morphing Instrument</a></p>
-                        <p class="publication-description">BXA capstone advised by Prof. Chris Donahue (Aug 2026 – present). A guitar-effect instrument that morphs continuously between real pedals so guitarists can design new hybrid tones. A VAE learns a continuous tone space from recordings of 10–20 overdrive, distortion, and fuzz pedals, played through a real-time plugin with a 2D tone plane and text control, and evaluated in recorded studio sessions with guitarists.</p>
+                        <p class="publication-title">ThirdDeck</p>
+                        <p class="publication-description">Team project for Generative AI (10-423) at Carnegie Mellon University. Steers Stable Audio 3, an open-weight music diffusion model, to generate the transition between two songs the way a DJ would. I lead sampling and guidance, and designed training-free guidance that steers each denoising step with differentiable loudness and key losses. Built the diffusion baselines and compared them against a crossfade and DJtransGAN; LoRA fine-tuning on transitions from real DJ mixes is next.</p>
+                    </div>
+                </div>
+
+                <div class="publication-row project-row">
+                    <div class="row-icon">
+                        <p class="blog-date project-date">May 2026</p>
+                    </div>
+                    <div class="row-content">
+                        <p class="publication-title"><a target="_blank" rel="noopener noreferrer" href="https://www.cs.cmu.edu/~15322/book/index.html">ICM Interactive Textbook</a></p>
+                        <p class="publication-description">The online textbook for Intro to Computer Music (15-322/622) at Carnegie Mellon University. I did not write the book's content; I built its widgets, formatting, and design. That includes three widget libraries for sliders, interactive Plotly plots, and Manim animations, used throughout chapters 3 to 8 so students can hear and see each idea; live in-browser Python through Pyodide, so there is nothing to install; and the pipeline that assembles the chapters, converts them to MyST, and publishes the book.</p>
                         <p class="publication-links">
-                            <i class="far fa-arrow-alt-circle-right"></i> <a target="_blank" rel="noopener noreferrer" href="https://jiaweil6.github.io/bxa-capstone/">Project page</a>
+                            <i class="far fa-arrow-alt-circle-right"></i> <a target="_blank" rel="noopener noreferrer" href="https://www.cs.cmu.edu/~15322/book/index.html">Textbook</a>
+                            <i class="far fa-copy"></i> <a target="_blank" rel="noopener noreferrer" href="https://www.cs.cmu.edu/~15322/">Course site</a>
                         </p>
                     </div>
                 </div>
 
-                <div class="publication-row">
+                <div class="publication-row project-row">
                     <div class="row-icon">
-                        <img src="img/publications/project-aurora.svg" class="publication-icon" loading="lazy" alt="Project icon" />
+                        <p class="blog-date project-date">Jan 2024</p>
                     </div>
                     <div class="row-content">
-                        <p class="publication-title">Piano Genie Max Edition</p>
-                        <p class="publication-description">Final project for Twisted Signals at Carnegie Mellon University (Apr 2026). Rebuilt Piano Genie in Max 9, running the Magenta.js model through Node for Max so eight computer keys play all 88 piano keys. A JavaScript style arranger re-voices the played notes in real time as classical, jazz, or J-pop in any key and mode, feeding an 8-voice sampler (piano, violin, organ, guitar) with custom chorus, stereo delay, and reverb effects.</p>
-                    </div>
-                </div>
-
-                <div class="publication-row">
-                    <div class="row-icon">
-                        <img src="img/publications/project-aurora.svg" class="publication-icon" loading="lazy" alt="Project icon" />
-                    </div>
-                    <div class="row-content">
-                        <p class="publication-title">Intergram</p>
-                        <p class="publication-description">Google-sponsored GenAI Hackathon at the Tepper School of Business (Mar 2024). Led a four-person team as primary developer on a Python demo of a multilingual messaging platform that lets each user chat in their preferred language. Finished in the top 15% of teams.</p>
-                    </div>
-                </div>
-
-                <div class="publication-row">
-                    <div class="row-icon">
-                        <img src="img/publications/project-aurora.svg" class="publication-icon" loading="lazy" alt="Project icon" />
-                    </div>
-                    <div class="row-content">
-                        <p class="publication-title">CMUapartment.com</p>
-                        <p class="publication-description">24-hour hackathon (Jan 2024). Led a three-person team to build a website that helps CMU students find housing by ranking apartments on each student's priorities. Built the responsive front end with JavaScript, Bootstrap, and jQuery, including slider-weighted scoring, filters, and live rankings.</p>
+                        <p class="publication-title"><a target="_blank" rel="noopener noreferrer" href="https://jiaweil6.github.io/cmu-apartment/">CMUapartment.com</a></p>
+                        <p class="publication-description">24-hour hackathon project, rebuilt in 2026. Led a three-person team to build a website that helps CMU students find housing by ranking apartments on each student's priorities, with a responsive JavaScript, Bootstrap, and jQuery front end. In November 2026 I rebuilt it with AI coding agents as a Next.js site with a map of every apartment, plus GitHub Actions that keep prices, availability, commute times, and the list of buildings up to date on their own. The original cmuapartment.com domain is no longer active, so the site now lives on GitHub Pages.</p>
+                        <p class="publication-links">
+                            <i class="far fa-arrow-alt-circle-right"></i> <a target="_blank" rel="noopener noreferrer" href="https://jiaweil6.github.io/cmu-apartment/">Live site</a>
+                            <i class="fab fa-github"></i> <a target="_blank" rel="noopener noreferrer" href="https://github.com/jiaweil6/cmu-apartment">GitHub</a>
+                        </p>
                     </div>
                 </div>
             </div>
         </div>
         <!-- End Projects -->
+
+        <!-- Music -->
+        <div class="content-section" id="music-section">
+            <div class="container-fluid">
+                <div class="section-header-row">
+                    <h3 class="section-header">Music</h3>
+                </div>
+
+                <div class="course-row project-row">
+                    <div class="row-icon">
+                        <p class="blog-date project-date">Apr 2026</p>
+                    </div>
+                    <div class="row-content">
+                        <p class="publication-title"><a target="_blank" rel="noopener noreferrer" href="https://github.com/jiaweil6/max-genie">Max Genie</a></p>
+                        <p class="teaching-position">Digital instrument in Max/MSP · Piano Genie style modes</p>
+                        <p class="publication-description">Started as my final project for Twisted Signals at Carnegie Mellon University. A Max/MSP instrument built around Piano Genie, so eight computer keys play all 88 piano keys, released as a standalone Mac app that runs offline. A real-time arranger re-voices the notes as classical, jazz, or J-pop through a custom 8-voice sampler. I then fine-tuned Piano Genie's decoder in PyTorch into swappable jazz and J-pop style modes, keeping the encoder frozen so the buttons feel the same in every mode, and curated a J-pop piano dataset from Aria-MIDI with MinHash cover matching. Both modes beat the base model on held-out songs, and a web demo switches between them.</p>
+                        <p class="publication-links">
+                            <i class="fab fa-github"></i> <a target="_blank" rel="noopener noreferrer" href="https://github.com/jiaweil6/max-genie">GitHub</a>
+                            <i class="far fa-arrow-alt-circle-right"></i> <a target="_blank" rel="noopener noreferrer" href="https://github.com/jiaweil6/max-genie/releases/tag/v1.0">Mac app</a>
+                            <i class="fab fa-github"></i> <a target="_blank" rel="noopener noreferrer" href="https://github.com/jiaweil6/piano-genie-styles">Style modes code</a>
+                            <i class="far fa-arrow-alt-circle-right"></i> <a target="_blank" rel="noopener noreferrer" href="https://jiaweil6.github.io/piano-genie-styles/demo/">Web demo</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="course-row project-row">
+                    <div class="row-icon">
+                        <p class="blog-date project-date">2023</p>
+                    </div>
+                    <div class="row-content">
+                        <p class="publication-title"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=eSNqY8VBvJM">The Spark in Me</a></p>
+                        <p class="teaching-position">Original song · Dwight School Seoul's official school song</p>
+                        <p class="publication-description">An original song I wrote for my high school's tenth anniversary, which became Dwight School Seoul's official school song. I composed and arranged it in MIDI, brought in string players and drummers to record their parts, mixed it in Ableton Live, and mastered it in Dolby Atmos in Logic Pro. Lyrics and vocals by Sehyun Ra, additional vocals by Emily Bell, and saxophone by James Jang.</p>
+                        <p class="publication-links">
+                            <i class="fab fa-youtube"></i> <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=eSNqY8VBvJM">Watch on YouTube</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="course-row project-row">
+                    <div class="row-icon">
+                        <p class="blog-date project-date">2023</p>
+                    </div>
+                    <div class="row-content">
+                        <p class="publication-title"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=nc-TanIDAzU">Someone You Loved</a></p>
+                        <p class="teaching-position">Orchestral arrangement of the Lewis Capaldi song</p>
+                        <p class="publication-description">An orchestral, cinematic arrangement. I arranged it in MIDI, brought in string players and percussionists to record their parts, and mixed the session of more than 50 tracks in Ableton Live before mastering it in stereo.</p>
+                        <p class="publication-links">
+                            <i class="fab fa-youtube"></i> <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=nc-TanIDAzU">Watch on YouTube</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Music -->
 
         <!-- Blog -->
         <div class="content-section" id="blog-section">
@@ -338,11 +373,39 @@ Daniel R. Jiang Webpage Design/Template
 
                 <div class="blog-list">
                     <article class="blog-row">
+                        <p class="blog-date">Jan 2026</p>
+                        <div class="blog-content">
+                            <div class="blog-title-row">
+                                <p class="blog-title"><a target="_blank" rel="noopener noreferrer" href="https://davidaudio.streamlit.app/equalizer">Algorithm Behind Digital Equalizer? How Is EQ Implemented in a Computer?</a></p>
+                                <span class="blog-tag">Filters</span>
+                            </div>
+                            <p class="blog-excerpt">How digital EQ filters (low-pass, high-pass, shelf, band-pass, and notch) shape the volume of each frequency band. The original Streamlit post, not yet translated into a live pyquist notebook.</p>
+                            <p class="blog-links">
+                                <a target="_blank" rel="noopener noreferrer" href="https://davidaudio.streamlit.app/equalizer">Read on Streamlit</a>
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="blog-row">
+                        <p class="blog-date">Jun 2025</p>
+                        <div class="blog-content">
+                            <div class="blog-title-row">
+                                <p class="blog-title"><a target="_blank" rel="noopener noreferrer" href="https://davidaudio.streamlit.app/phase_vocoder">Algorithm Behind Finishing a 40-Min Lecture in 20? What Is Phase Vocoder?</a></p>
+                                <span class="blog-tag">Phase Vocoder</span>
+                            </div>
+                            <p class="blog-excerpt">How the phase vocoder speeds audio up or slows it down without changing its pitch. The original Streamlit post, not yet translated into a live pyquist notebook.</p>
+                            <p class="blog-links">
+                                <a target="_blank" rel="noopener noreferrer" href="https://davidaudio.streamlit.app/phase_vocoder">Read on Streamlit</a>
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="blog-row">
                         <p class="blog-date">Mar 2025</p>
                         <div class="blog-content">
                             <div class="blog-title-row">
                                 <p class="blog-title"><a target="_blank" rel="noopener noreferrer" href="blog/audio/posts/convolution.html">Algorithm Behind Realistic Reverb? What is Convolution?</a></p>
-                                <span class="blog-tag">Audio DSP</span>
+                                <span class="blog-tag">Reverb</span>
                             </div>
                             <p class="blog-excerpt">An interactive version of the original Streamlit post, covering the main intuition, equations, and figures behind convolution reverb.</p>
                             <p class="blog-links">
@@ -357,7 +420,7 @@ Daniel R. Jiang Webpage Design/Template
     </main>
 
     <p class="template-credit">
-        Designed by <a target="_blank" rel="noopener noreferrer" href="https://danielrjiang.github.io/">Daniel R. Jiang</a>.
+        Inspired by <a target="_blank" rel="noopener noreferrer" href="https://danielrjiang.github.io/">Daniel R. Jiang</a>.
     </p>
     <button class="back-to-top" aria-label="Back to top">
         <i class="fas fa-arrow-up"></i>

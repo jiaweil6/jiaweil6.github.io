@@ -124,11 +124,11 @@ function requireFields(entry, fields, sectionHeading, file) {
 const ENTRY_FIELDS = {
   Education: ['logo', 'logo_alt', 'degree', 'meta'],
   Publications: ['url', 'icon', 'icon_alt', 'tags', 'authors', 'links'],
-  Experience: ['label', 'organization', 'details'],
+  Experience: ['date', 'organization', 'details'],
   'Teaching Experience': ['course', 'course_url', 'url', 'audience', 'position', 'links'],
-  Projects: ['icon', 'icon_alt'],
-  Music: ['url', 'subtitle', 'links'],
-  Blog: ['date', 'tag', 'url', 'link_label'],
+  Projects: ['date'],
+  Music: ['date', 'url', 'subtitle', 'links'],
+  Blog: ['date', 'url', 'link_label'],
 };
 
 function validateSection(section, meta, file) {

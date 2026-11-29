@@ -46,11 +46,11 @@
 
 :root {
     /* Highlight Color (RGB components for use in rgba()) */
-    --highlight-color-r: 60;
-    --highlight-color-g: 140;
-    --highlight-color-b: 80;
-    --accent-color-r: 142;
-    --accent-color-g: 45;
+    --highlight-color-r: 217;
+    --highlight-color-g: 84;
+    --highlight-color-b: 30;
+    --accent-color-r: 217;
+    --accent-color-g: 84;
     --accent-color-b: 30;
     --highlight-gradient: linear-gradient(
         98deg,
@@ -63,27 +63,27 @@
     );
 
     /* Grayscale Palette */
-    --color-black: #121212;
-    --color-ink: #1a1a1a;
+    --color-black: #111111;
+    --color-ink: #111111;
     --color-gray-dark: #333333;
     --color-gray: #666666;
     --color-gray-light: #999999;
     --color-gray-pale: #e8e8e8;
     --color-white: #ffffff;
     --color-accent: rgb(var(--accent-color-r), var(--accent-color-g), var(--accent-color-b));
-    --color-page-background: #f8f2eb;
-    --color-surface-raised: #fcf8f2;
+    --color-page-background: #F3EEE3;
+    --color-surface-raised: #f8f4ec;
     --color-nav-link: #626262;
-    --color-copy: #292929;
+    --color-copy: #111111;
     --color-copy-soft: #474747;
     --color-copy-softer: #8d8d8d;
     --color-copy-muted: #979797;
-    --color-surface-overlay: rgba(252, 248, 242, 0.78);
-    --color-surface-overlay-hover: rgba(255, 252, 247, 0.96);
-    --color-menu-background: rgba(252, 248, 242, 0.95);
-    --color-menu-background-mobile: rgba(252, 248, 242, 0.98);
-    --color-menu-border-strong: rgba(18, 18, 18, 0.14);
-    --color-menu-border-soft: rgba(18, 18, 18, 0.10);
+    --color-surface-overlay: rgba(243, 238, 227, 0.78);
+    --color-surface-overlay-hover: rgba(248, 244, 236, 0.96);
+    --color-menu-background: rgba(243, 238, 227, 0.95);
+    --color-menu-background-mobile: rgba(243, 238, 227, 0.98);
+    --color-menu-border-strong: rgba(17, 17, 17, 0.14);
+    --color-menu-border-soft: rgba(17, 17, 17, 0.10);
     --color-dropdown-shadow: 0 12px 28px rgba(18, 18, 18, 0.08);
     --color-icon-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
     --color-icon-shadow-hover: 0 2px 6px rgba(0, 0, 0, 0.12);
@@ -107,7 +107,7 @@
     --tag-pill-font-size: clamp(0.25rem, 1.3vw, 0.6rem);
     --tag-pill-padding-v: clamp(1px, 0.3vw, 2px);
     --tag-pill-padding-h: clamp(2px, 0.8vw, 8px);
-    --tag-pill-bg: #f3f3f3;
+    --tag-pill-bg: #e9e3d6;
     --tag-pill-gap: clamp(2px, 0.5vw, 3px);
     --icon-tags-margin-top: clamp(3px, 1vw, 6px);
     --tag-filter-font-size: clamp(0.6rem, 1.8vw, 0.75rem);
@@ -136,33 +136,33 @@
 
 html[data-theme='dark'] {
     color-scheme: dark;
-    --highlight-color-r: 108;
-    --highlight-color-g: 182;
-    --highlight-color-b: 133;
-    --accent-color-r: 244;
-    --accent-color-g: 172;
-    --accent-color-b: 127;
-    --color-black: #f4eee6;
-    --color-ink: #e7e0d7;
-    --color-gray-dark: #c1c8cf;
-    --color-gray: #9ea8af;
-    --color-gray-light: #7c8992;
-    --color-gray-pale: #2b353b;
-    --color-white: #171d21;
-    --tag-pill-bg: #232c31;
-    --color-page-background: #10161a;
-    --color-surface-raised: #171f24;
-    --color-nav-link: #a0abb3;
-    --color-copy: #d8d0c5;
-    --color-copy-soft: #c3ccd2;
-    --color-copy-softer: #97a1a8;
-    --color-copy-muted: #7d8891;
-    --color-surface-overlay: rgba(23, 31, 36, 0.82);
-    --color-surface-overlay-hover: rgba(28, 38, 43, 0.96);
-    --color-menu-background: rgba(18, 24, 29, 0.93);
-    --color-menu-background-mobile: rgba(18, 24, 29, 0.97);
-    --color-menu-border-strong: rgba(244, 238, 230, 0.14);
-    --color-menu-border-soft: rgba(244, 238, 230, 0.08);
+    --highlight-color-r: 217;
+    --highlight-color-g: 84;
+    --highlight-color-b: 30;
+    --accent-color-r: 217;
+    --accent-color-g: 84;
+    --accent-color-b: 30;
+    --color-black: #F3EEE3;
+    --color-ink: #F3EEE3;
+    --color-gray-dark: #d2cbbf;
+    --color-gray: #aaa397;
+    --color-gray-light: #8a8479;
+    --color-gray-pale: #2a2927;
+    --color-white: #1a1a1a;
+    --tag-pill-bg: #222120;
+    --color-page-background: #111111;
+    --color-surface-raised: #1a1a1a;
+    --color-nav-link: #aaa397;
+    --color-copy: #F3EEE3;
+    --color-copy-soft: #d2cbbf;
+    --color-copy-softer: #aaa397;
+    --color-copy-muted: #8a8479;
+    --color-surface-overlay: rgba(26, 26, 26, 0.82);
+    --color-surface-overlay-hover: rgba(34, 33, 32, 0.96);
+    --color-menu-background: rgba(17, 17, 17, 0.93);
+    --color-menu-background-mobile: rgba(17, 17, 17, 0.97);
+    --color-menu-border-strong: rgba(243, 238, 227, 0.14);
+    --color-menu-border-soft: rgba(243, 238, 227, 0.08);
     --color-dropdown-shadow: 0 18px 34px rgba(0, 0, 0, 0.34);
     --color-icon-shadow: 0 10px 22px rgba(0, 0, 0, 0.34);
     --color-icon-shadow-hover: 0 12px 26px rgba(0, 0, 0, 0.42);
@@ -833,6 +833,13 @@ html[data-theme='dark'] .bio-portrait-image-dark {
 
 .publication-row.last-visible {
     border-bottom: none;
+}
+
+/* Project and experience rows: a date column in place of the icon, matching the blog */
+.publication-row.project-row,
+.course-row.project-row {
+    grid-template-columns: 82px minmax(0, 1fr);
+    gap: 16px;
 }
 
 /* Publication Icon/Thumbnail */

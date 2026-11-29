@@ -19,7 +19,7 @@ social:
 
 Hey, I'm David! I'm an undergrad at Carnegie Mellon University in the BESA program, studying Electrical and Computer Engineering and Music Technology. As a musician, engineer, and researcher, I'm particularly interested in how advanced technology can help people become a more creative version of themselves. My engineering interests center on signal processing, especially signals sampled at 44.1 kHz. Feel free to reach out if you have any questions, or if you just want to chat!
 
-Right now I'm a research intern in Prof. Chris Donahue's [G-CLef lab](https://gclef-cmu.org), a teaching assistant for Intro to Computer Music, and I'm building a pedal-morphing guitar instrument for my BXA capstone.
+Right now I'm a teaching assistant for Intro to Computer Music with Prof. Chris Donahue, and I'm working on machine learning for music: steering a music diffusion model to write DJ transitions, and fine-tuning Piano Genie to play jazz and J-pop.
 
 I'm also a sports enthusiast. Collegiate-level badminton player 🏸, single-digit handicap golfer ⛳, and recently a V2-4 climber 🧗. I'm always down to stay active, so definitely hit me up if you're interested!
 
@@ -27,12 +27,14 @@ I'm also a sports enthusiast. Collegiate-level badminton player 🏸, single-dig
 
 - Audio Signal Processing
 - Generative Music
-- Neural Audio Effects
+- Machine Learning
 - Electroacoustics
 
 ### Skills
 
+- **Machine Learning** — PyTorch · Diffusion Models · LoRA · Distillation
 - **Digital Signal Processing** — Python · MATLAB · C · Max/MSP
+- **Software** — JavaScript · Git · GitHub Actions
 - **Music Production** — Logic · Ableton · Pro Tools
 
 ### Languages
@@ -63,96 +65,138 @@ meta: Seoul, South Korea · Class of 2023 · Varsity Badminton, Varsity Basketba
 
 ## Experience
 
-### Research Intern
-
-```yaml
-label: G-CLef
-organization: Generative Creativity Lab, Carnegie Mellon University
-organization_url: https://gclef-cmu.org
-details: Advised by Prof. Chris Donahue · Sep 2026 – Present
-```
-
-Collaborating with Yewon Kim on an ongoing research project.
-
 ### Research Intern, Course Development
 
 ```yaml
-label: 15-322/622
+date: May 2026 – Aug 2026
 organization: Intro to Computer Music, Carnegie Mellon University
 organization_url: https://www.cs.cmu.edu/~15322/
-details: Advised by Prof. Chris Donahue · May 2026 – Aug 2026
+details: Advised by Prof. Chris Donahue
 links:
   - { icon: far fa-copy, label: Course site, url: "https://www.cs.cmu.edu/~15322/" }
   - { icon: far fa-arrow-alt-circle-right, label: browseraudio on GitHub, url: "https://github.com/jiaweil6/browseraudio" }
   - { icon: far fa-arrow-alt-circle-right, label: PyPI, url: "https://pypi.org/project/browseraudio/" }
 ```
 
-Co-developed the Fall 2026 redesign of the course, building its interactive online textbook and course website with Jupyter Book and MyST. Added live in-browser Python (Pyodide), interactive Plotly widgets, and Manim animations to teach DSP concepts; built and published **browseraudio**, an open-source library for recording and playing audio in browser-based Python; and wrote new assignments on convolution, Fourier analysis, filters, and reverb with Python autograder tests for Gradescope.
+Co-developed the course's rebuild from Nyquist to Python, along with its interactive online textbook and course website (Jupyter Book, MyST, GitHub Actions). Built widget libraries for live in-browser Python (Pyodide), Plotly, and Manim that let students hear and see DSP concepts; designed and implemented the convolution, Fourier, and filters assignment end to end, including its Gradescope autograder; and created and published **browseraudio**, an open-source library for recording and playing audio in browser-based Python.
 
-## Teaching Experience
-
-### Intro to Computer Music
+### Teaching Assistant
 
 ```yaml
-course: 15-322/622
-course_url: https://www.cs.cmu.edu/~15322/
-url: https://www.cs.cmu.edu/~15322/
-audience: Undergraduate / Graduate
-position: Teaching Assistant, Spring 2026 – Present
+date: Jan 2026 – Present
+organization: Intro to Computer Music, Carnegie Mellon University
+organization_url: https://www.cs.cmu.edu/~15322/
+details: Taught by Prof. Chris Donahue
 links:
   - { icon: far fa-copy, label: Course site, url: "https://www.cs.cmu.edu/~15322/" }
 ```
 
-Work with Professor Chris Donahue to support a programming- and project-based course covering digital audio fundamentals, sound synthesis, and audio signal processing. Host office hours, answer student questions on Piazza, lead review sessions, and grade assignments and final projects, with a focus on helping students apply computational tools to sound synthesis, audio effects, and music composition.
+TA for both the original Nyquist course and its Python redesign, a programming- and project-based course covering digital audio, sound synthesis, and audio signal processing. Hold office hours and review sessions, answer student questions on Piazza, and grade assignments and final projects.
 
 ## Projects
 
-### Pedal Morphing Instrument
+### ThirdDeck
 
 ```yaml
-url: https://jiaweil6.github.io/bxa-capstone/
-icon: img/publications/project-aurora.svg
-icon_alt: Project icon
+date: Nov 2026
+```
+
+Team project for Generative AI (10-423) at Carnegie Mellon University. Steers Stable Audio 3, an open-weight music diffusion model, to generate the transition between two songs the way a DJ would. I lead sampling and guidance, and designed training-free guidance that steers each denoising step with differentiable loudness and key losses. Built the diffusion baselines and compared them against a crossfade and DJtransGAN; LoRA fine-tuning on transitions from real DJ mixes is next.
+
+### ICM Interactive Textbook
+
+```yaml
+date: May 2026
+url: https://www.cs.cmu.edu/~15322/book/index.html
 links:
-  - { icon: far fa-arrow-alt-circle-right, label: Project page, url: "https://jiaweil6.github.io/bxa-capstone/" }
+  - { icon: far fa-arrow-alt-circle-right, label: Textbook, url: "https://www.cs.cmu.edu/~15322/book/index.html" }
+  - { icon: far fa-copy, label: Course site, url: "https://www.cs.cmu.edu/~15322/" }
 ```
 
-BXA capstone advised by Prof. Chris Donahue (Aug 2026 – present). A guitar-effect instrument that morphs continuously between real pedals so guitarists can design new hybrid tones. A VAE learns a continuous tone space from recordings of 10–20 overdrive, distortion, and fuzz pedals, played through a real-time plugin with a 2D tone plane and text control, and evaluated in recorded studio sessions with guitarists.
-
-### Piano Genie Max Edition
-
-```yaml
-icon: img/publications/project-aurora.svg
-icon_alt: Project icon
-```
-
-Final project for Twisted Signals at Carnegie Mellon University (Apr 2026). Rebuilt Piano Genie in Max 9, running the Magenta.js model through Node for Max so eight computer keys play all 88 piano keys. A JavaScript style arranger re-voices the played notes in real time as classical, jazz, or J-pop in any key and mode, feeding an 8-voice sampler (piano, violin, organ, guitar) with custom chorus, stereo delay, and reverb effects.
-
-### Intergram
-
-```yaml
-icon: img/publications/project-aurora.svg
-icon_alt: Project icon
-```
-
-Google-sponsored GenAI Hackathon at the Tepper School of Business (Mar 2024). Led a four-person team as primary developer on a Python demo of a multilingual messaging platform that lets each user chat in their preferred language. Finished in the top 15% of teams.
+The online textbook for Intro to Computer Music (15-322/622) at Carnegie Mellon University. I did not write the book's content; I built its widgets, formatting, and design. That includes three widget libraries for sliders, interactive Plotly plots, and Manim animations, used throughout chapters 3 to 8 so students can hear and see each idea; live in-browser Python through Pyodide, so there is nothing to install; and the pipeline that assembles the chapters, converts them to MyST, and publishes the book.
 
 ### CMUapartment.com
 
 ```yaml
-icon: img/publications/project-aurora.svg
-icon_alt: Project icon
+date: Jan 2024
+url: https://jiaweil6.github.io/cmu-apartment/
+links:
+  - { icon: far fa-arrow-alt-circle-right, label: Live site, url: "https://jiaweil6.github.io/cmu-apartment/" }
+  - { icon: fab fa-github, label: GitHub, url: "https://github.com/jiaweil6/cmu-apartment" }
 ```
 
-24-hour hackathon (Jan 2024). Led a three-person team to build a website that helps CMU students find housing by ranking apartments on each student's priorities. Built the responsive front end with JavaScript, Bootstrap, and jQuery, including slider-weighted scoring, filters, and live rankings.
+24-hour hackathon project, rebuilt in 2026. Led a three-person team to build a website that helps CMU students find housing by ranking apartments on each student's priorities, with a responsive JavaScript, Bootstrap, and jQuery front end. In November 2026 I rebuilt it with AI coding agents as a Next.js site with a map of every apartment, plus GitHub Actions that keep prices, availability, commute times, and the list of buildings up to date on their own. The original cmuapartment.com domain is no longer active, so the site now lives on GitHub Pages.
+
+## Music
+
+### Max Genie
+
+```yaml
+date: Apr 2026
+url: https://github.com/jiaweil6/max-genie
+subtitle: Digital instrument in Max/MSP · Piano Genie style modes
+links:
+  - { icon: fab fa-github, label: GitHub, url: "https://github.com/jiaweil6/max-genie" }
+  - { icon: far fa-arrow-alt-circle-right, label: Mac app, url: "https://github.com/jiaweil6/max-genie/releases/tag/v1.0" }
+  - { icon: fab fa-github, label: Style modes code, url: "https://github.com/jiaweil6/piano-genie-styles" }
+  - { icon: far fa-arrow-alt-circle-right, label: Web demo, url: "https://jiaweil6.github.io/piano-genie-styles/demo/" }
+```
+
+Started as my final project for Twisted Signals at Carnegie Mellon University. A Max/MSP instrument built around Piano Genie, so eight computer keys play all 88 piano keys, released as a standalone Mac app that runs offline. A real-time arranger re-voices the notes as classical, jazz, or J-pop through a custom 8-voice sampler. I then fine-tuned Piano Genie's decoder in PyTorch into swappable jazz and J-pop style modes, keeping the encoder frozen so the buttons feel the same in every mode, and curated a J-pop piano dataset from Aria-MIDI with MinHash cover matching. Both modes beat the base model on held-out songs, and a web demo switches between them.
+
+### The Spark in Me
+
+```yaml
+date: 2023
+url: https://www.youtube.com/watch?v=eSNqY8VBvJM
+subtitle: Original song · Dwight School Seoul's official school song
+links:
+  - { icon: fab fa-youtube, label: Watch on YouTube, url: "https://www.youtube.com/watch?v=eSNqY8VBvJM" }
+```
+
+An original song I wrote for my high school's tenth anniversary, which became Dwight School Seoul's official school song. I composed and arranged it in MIDI, brought in string players and drummers to record their parts, mixed it in Ableton Live, and mastered it in Dolby Atmos in Logic Pro. Lyrics and vocals by Sehyun Ra, additional vocals by Emily Bell, and saxophone by James Jang.
+
+### Someone You Loved
+
+```yaml
+date: 2023
+url: https://www.youtube.com/watch?v=nc-TanIDAzU
+subtitle: Orchestral arrangement of the Lewis Capaldi song
+links:
+  - { icon: fab fa-youtube, label: Watch on YouTube, url: "https://www.youtube.com/watch?v=nc-TanIDAzU" }
+```
+
+An orchestral, cinematic arrangement. I arranged it in MIDI, brought in string players and percussionists to record their parts, and mixed the session of more than 50 tracks in Ableton Live before mastering it in stereo.
 
 ## Blog
+
+### Algorithm Behind Digital Equalizer? How Is EQ Implemented in a Computer?
+
+```yaml
+date: Jan 2026
+tag: Filters
+url: https://davidaudio.streamlit.app/equalizer
+link_label: Read on Streamlit
+```
+
+How digital EQ filters (low-pass, high-pass, shelf, band-pass, and notch) shape the volume of each frequency band. The original Streamlit post, not yet translated into a live pyquist notebook.
+
+### Algorithm Behind Finishing a 40-Min Lecture in 20? What Is Phase Vocoder?
+
+```yaml
+date: Jun 2025
+tag: Phase Vocoder
+url: https://davidaudio.streamlit.app/phase_vocoder
+link_label: Read on Streamlit
+```
+
+How the phase vocoder speeds audio up or slows it down without changing its pitch. The original Streamlit post, not yet translated into a live pyquist notebook.
 
 ### Algorithm Behind Realistic Reverb? What is Convolution?
 
 ```yaml
 date: Mar 2025
-tag: Audio DSP
+tag: Reverb
 url: blog/audio/posts/convolution.html
 link_label: Read post
 ```
