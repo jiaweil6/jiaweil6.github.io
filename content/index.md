@@ -3,7 +3,7 @@ title: Jiawei Liu
 description: Jiawei (David) Liu, Carnegie Mellon BESA student in Electrical and Computer Engineering and Music Technology working on audio signal processing and generative music tools.
 author: Jiawei Liu
 canonical: https://jiaweil6.github.io/my-website/
-name: Jiawei Liu
+name: David Liu
 native_name: 刘嘉唯
 email: jiaweil6@andrew.cmu.edu
 cv: files/cv.pdf
@@ -34,7 +34,7 @@ I'm also a sports enthusiast. Collegiate-level badminton player 🏸, single-dig
 
 - **Machine Learning** — PyTorch · Diffusion Models · LoRA · Distillation
 - **Digital Signal Processing** — Python · MATLAB · C · Max/MSP
-- **Software** — JavaScript · Git · GitHub Actions
+- **Software Engineering** — JavaScript · Git · GitHub Actions
 - **Music Production** — Logic · Ableton · Pro Tools
 
 ### Languages
