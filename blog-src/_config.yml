@@ -35,7 +35,7 @@ html:
   baseurl: ""
 
 repository:
-  url: "https://github.com/jiaweil6/My_Website"
+  url: "https://github.com/jiaweil6/jiaweil6.github.io"
   path_to_book: "blog-src"
   branch: main
 
@@ -66,7 +66,7 @@ sphinx:
     html_theme_options:
       use_download_button: false
       home_page_in_toc: false
-      repository_url: https://github.com/jiaweil6/My_Website
+      repository_url: https://github.com/jiaweil6/jiaweil6.github.io
       repository_branch: main
     # No left sidebar at all — the injected site menu (site-chrome.js) is
     # the navigation; custom.css hides the sidebar container and header.

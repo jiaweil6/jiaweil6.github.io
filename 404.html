@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Page not found</title>
+    <script>
+        // The site moved from /my-website/ (earlier /My_Website/) to the root:
+        // forward any old link to the same page, keeping query and hash.
+        var oldPrefix = /^\/(my-website|my_website)(?=\/|$)/i;
+        if (oldPrefix.test(location.pathname)) {
+            location.replace((location.pathname.replace(oldPrefix, "") || "/") + location.search + location.hash);
+        }
+    </script>
+</head>
+<body>
+    <p>Page not found. <a href="/">Go to the homepage</a>.</p>
+</body>
+</html>

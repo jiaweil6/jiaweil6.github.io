@@ -2,7 +2,7 @@
 title: Jiawei Liu
 description: Jiawei (David) Liu, Carnegie Mellon BESA student in Electrical and Computer Engineering and Music Technology working on audio signal processing and generative music tools.
 author: Jiawei Liu
-canonical: https://jiaweil6.github.io/my-website/
+canonical: https://jiaweil6.github.io/
 name: David Liu
 native_name: 刘嘉唯
 email: jiaweil6@andrew.cmu.edu
