@@ -2,7 +2,7 @@
 title: Jiawei Liu
 description: Jiawei (David) Liu, Carnegie Mellon BESA student in Electrical and Computer Engineering and Music Technology working on audio signal processing and generative music tools.
 author: Jiawei Liu
-canonical: https://jiaweil6.github.io/
+canonical: https://davidliu.io/
 name: David Liu
 native_name: 刘嘉唯
 email: jiaweil6@andrew.cmu.edu
@@ -119,9 +119,9 @@ The online textbook for Intro to Computer Music (15-322/622) at Carnegie Mellon 
 
 ```yaml
 date: Jan 2024
-url: https://jiaweil6.github.io/cmu-apartment/
+url: https://davidliu.io/cmu-apartment/
 links:
-  - { icon: far fa-arrow-alt-circle-right, label: Live site, url: "https://jiaweil6.github.io/cmu-apartment/" }
+  - { icon: far fa-arrow-alt-circle-right, label: Live site, url: "https://davidliu.io/cmu-apartment/" }
   - { icon: fab fa-github, label: GitHub, url: "https://github.com/jiaweil6/cmu-apartment" }
 ```
 
@@ -139,7 +139,7 @@ links:
   - { icon: fab fa-github, label: GitHub, url: "https://github.com/jiaweil6/max-genie" }
   - { icon: far fa-arrow-alt-circle-right, label: Mac app, url: "https://github.com/jiaweil6/max-genie/releases/tag/v1.0" }
   - { icon: fab fa-github, label: Style modes code, url: "https://github.com/jiaweil6/piano-genie-styles" }
-  - { icon: far fa-arrow-alt-circle-right, label: Web demo, url: "https://jiaweil6.github.io/piano-genie-styles/demo/" }
+  - { icon: far fa-arrow-alt-circle-right, label: Web demo, url: "https://davidliu.io/piano-genie-styles/demo/" }
 ```
 
 Started as my final project for Twisted Signals at Carnegie Mellon University. A Max/MSP instrument built around Piano Genie, so eight computer keys play all 88 piano keys, released as a standalone Mac app that runs offline. A real-time arranger re-voices the notes as classical, jazz, or J-pop through a custom 8-voice sampler. I then fine-tuned Piano Genie's decoder in PyTorch into swappable jazz and J-pop style modes, keeping the encoder frozen so the buttons feel the same in every mode, and curated a J-pop piano dataset from Aria-MIDI with MinHash cover matching. Both modes beat the base model on held-out songs, and a web demo switches between them.
