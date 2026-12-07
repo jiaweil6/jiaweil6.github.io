@@ -59,16 +59,16 @@
 <body>
 <main>
   <h1>LISTENING ROOM</h1>
-  <p class="sub">The two sounds from my <a href="https://github.com/jiaweil6">GitHub profile</a>. Back to <a href="/">davidliu.io</a>.</p>
+  <p class="sub">From my <a href="https://github.com/jiaweil6">GitHub profile</a>. Back to <a href="/">davidliu.io</a>.</p>
 
   <section class="rack" id="specRack">
-    <div class="head"><span class="led"></span><span class="label">SPECTRUM ANALYZER</span><span class="meta">david-liu.wav · 8 s</span></div>
+    <div class="head"><span class="led"></span><span class="label">SPECTRUM ANALYZER</span></div>
     <div class="spec">
       <img src="david-liu.png" alt="A spectrogram in which the sound's frequencies spell DAVID LIU">
       <div class="head-line" id="specLine"></div>
     </div>
     <div class="transport"><button id="specPlay">▶ PLAY MY NAME</button>
-      <span class="status">One slow guitar strum per letter (Am, Fmaj7, C, G). The letters are drawn in quiet air above it, from 4.5 to 14.5 kHz.</span></div>
+      <span class="status">A slow guitar strum, with my name drawn on top.</span></div>
   </section>
 
   <section class="rack" id="rollRack">
@@ -81,14 +81,11 @@
       <button id="geniePlay" disabled>▶ PLAY MY COMMITS</button>
       <span class="status" id="status"></span>
     </div>
-    <p class="note">One column is one week of my commits; the rows are weekdays, Sunday at the bottom.
-      Each day I committed presses one of Piano Genie's eight buttons, Sunday the lowest and Saturday the highest,
-      and the model, in my jazz style mode, picks the actual piano notes, so every play is different.
-      Busier days hold their notes longer, and long empty stretches are shortened.</p>
+    <p class="note">Each day I commit presses a Piano Genie button, and the model picks the notes.</p>
   </section>
 
-  <footer>Piano Genie is by Chris Donahue, Ian Simon and Sander Dieleman. The jazz mode is my
-    <a href="https://github.com/jiaweil6/piano-genie-styles">style fine-tune</a> of it (<a href="/piano-genie-styles/demo/">web demo</a>). Source: <a href="https://github.com/jiaweil6/jiaweil6">jiaweil6/jiaweil6</a>.</footer>
+  <footer>Piano Genie by Chris Donahue, Ian Simon and Sander Dieleman, in my
+    <a href="https://github.com/jiaweil6/piano-genie-styles">jazz mode</a> (<a href="/piano-genie-styles/demo/">demo</a>).</footer>
 </main>
 
 <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-core@3.9.0/dist/tf-core.min.js"></script>
@@ -168,7 +165,7 @@ function drawRoll() {
   roll.appendChild(playLine);
   $("first").textContent = data.first;
   $("last").textContent = data.last;
-  $("rollMeta").textContent = `${data.bpm} BPM · ${data.total} contributions`;
+  $("rollMeta").textContent = `${data.total} contributions`;
 }
 
 function movePlayLine(x) {
