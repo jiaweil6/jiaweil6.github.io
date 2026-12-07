@@ -272,8 +272,12 @@ Daniel R. Jiang Webpage Design/Template
                         <p class="blog-date project-date">Nov 2026</p>
                     </div>
                     <div class="row-content">
-                        <p class="publication-title">ThirdDeck</p>
-                        <p class="publication-description">Team project for Generative AI (10-423) at Carnegie Mellon University. Steers Stable Audio 3, an open-weight music diffusion model, to generate the transition between two songs the way a DJ would. I lead sampling and guidance, and designed training-free guidance that steers each denoising step with differentiable loudness and key losses. Built the diffusion baselines and compared them against a crossfade and DJtransGAN; LoRA fine-tuning on transitions from real DJ mixes is next.</p>
+                        <p class="publication-title"><a target="_blank" rel="noopener noreferrer" href="https://github.com/jiaweil6/ThirdDeck">ThirdDeck</a></p>
+                        <p class="publication-description">Team project for Generative AI (10-423) at Carnegie Mellon University. Steers Stable Audio 3, an open-weight music diffusion model, to generate the transition between two songs the way a DJ would. Differentiable loudness and key losses steer each denoising step without retraining. The model has no tempo input, so the final method starts it from a crossfade time-stretched onto the tempo ramp and optimizes the noise the sampler draws at every step, which keeps the crossfade's beats and lands the target key far more often. I also fine-tuned a LoRA on transitions from real DJ mixes.</p>
+                        <p class="publication-links">
+                            <i class="fab fa-github"></i> <a target="_blank" rel="noopener noreferrer" href="https://github.com/jiaweil6/ThirdDeck">GitHub</a>
+                            <i class="far fa-arrow-alt-circle-right"></i> <a target="_blank" rel="noopener noreferrer" href="https://davidliu.io/ThirdDeck/">Audio demo</a>
+                        </p>
                     </div>
                 </div>
 

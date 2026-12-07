@@ -99,9 +99,13 @@ TA for both the original Nyquist course and its Python redesign, a programming- 
 
 ```yaml
 date: Nov 2026
+url: https://github.com/jiaweil6/ThirdDeck
+links:
+  - { icon: fab fa-github, label: GitHub, url: "https://github.com/jiaweil6/ThirdDeck" }
+  - { icon: far fa-arrow-alt-circle-right, label: Audio demo, url: "https://davidliu.io/ThirdDeck/" }
 ```
 
-Team project for Generative AI (10-423) at Carnegie Mellon University. Steers Stable Audio 3, an open-weight music diffusion model, to generate the transition between two songs the way a DJ would. I lead sampling and guidance, and designed training-free guidance that steers each denoising step with differentiable loudness and key losses. Built the diffusion baselines and compared them against a crossfade and DJtransGAN; LoRA fine-tuning on transitions from real DJ mixes is next.
+Team project for Generative AI (10-423) at Carnegie Mellon University. Steers Stable Audio 3, an open-weight music diffusion model, to generate the transition between two songs the way a DJ would. Differentiable loudness and key losses steer each denoising step without retraining. The model has no tempo input, so the final method starts it from a crossfade time-stretched onto the tempo ramp and optimizes the noise the sampler draws at every step, which keeps the crossfade's beats and lands the target key far more often. I also fine-tuned a LoRA on transitions from real DJ mixes.
 
 ### ICM Interactive Textbook
 
