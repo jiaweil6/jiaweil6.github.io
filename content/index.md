@@ -83,7 +83,7 @@ Co-developed the course's rebuild from Nyquist to Python, along with its interac
 ### Teaching Assistant
 
 ```yaml
-date: Jan 2026 – Present
+date: Jan 2026 – Dec 2026
 organization: Intro to Computer Music, Carnegie Mellon University
 organization_url: https://www.cs.cmu.edu/~15322/
 details: Taught by Prof. Chris Donahue
